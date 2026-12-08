@@ -527,5 +527,7 @@ MIT; see [LICENSE](LICENSE). The bundled sample and the files derived from the d
 
 ---
 
-[The book](https://oreil.ly/data-engineering-multimodal) · [All playbooks](https://github.com/Data-Engineering-for-Multimodal-AI#playbooks) · Previous: [Playbook 12](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-12-multimodal-streamkit-ops-pipeline) · Next: [Playbook 00: CLIP claims](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-00-multimodal-ai-CLIP-claims-pipeline)
+Part of [The Playbooks](https://github.com/Data-Engineering-for-Multimodal-AI/playbooks), the companion code for the book. If this playbook helped you, star that repo so other readers can find it.
+
+[The book](https://oreil.ly/data-engineering-multimodal) · [All playbooks](https://github.com/Data-Engineering-for-Multimodal-AI/playbooks#playbooks) · Previous: [Playbook 12](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-12-multimodal-streamkit-ops-pipeline) · Next: [Playbook 00: CLIP claims](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-00-multimodal-ai-CLIP-claims-pipeline)
 <!-- Substack post for this playbook: add link here -->
